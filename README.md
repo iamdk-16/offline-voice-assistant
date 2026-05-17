@@ -2,7 +2,7 @@
 
 A fully offline voice assistant built on AI Thinker VC-02 + ESP32. Voice commands are recognized entirely on-chip — no internet, no cloud, no API calls. Commands are sent via UART to ESP32 which controls lights, fan, curtains, and reads temperature/humidity.
 
-> **Note on pin selection:** This project was built on a custom ESP32 board used at RoboKidz Eduventures. The pin assignments reflect the available GPIO breakout on that board. If you are using a standard ESP32 DevKit, you may need to remap pins based on your board layout. All pins are defined at the top of `smart_home_vc02.ino` for easy remapping.
+> **Note on pin selection:** This project was built on a custom ESP32 board . The pin assignments reflect the available GPIO breakout on that board. If you are using a standard ESP32 DevKit, you may need to remap pins based on your board layout. All pins are defined at the top of `smart_home_vc02.ino` for easy remapping.
 
 ## Circuit Diagram
 
